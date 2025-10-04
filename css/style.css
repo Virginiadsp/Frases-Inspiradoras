@@ -1,0 +1,50 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.container {
+    width: 1300px;
+    height: 400px;
+    margin: 0 auto;
+    margin-top: 100px;
+    border: 2px solid black;
+    background-color: rgb(246, 233, 233);
+    padding-left: 50px;
+    padding-top: 80px;
+
+}
+
+h1{
+    color: rgb(0, 113, 128);
+    font-family: 'pixellari';
+}
+
+h2 {
+    font-size: 60px;
+    margin: 0;
+    padding-bottom: 30px;
+    color: rgb(154, 94, 146);
+}
+
+button {
+    background-color: rgb(0, 113, 128);
+    color: rgb(236, 226, 226);
+    padding: 12px;
+    border-radius: 5px;
+    font-family: 'pixellari';
+}
+
+@font-face {
+    font-family: 'pixellari';
+    src: url(../fonts/Pixellari.ttf);
+}
+
+@font-face {
+    font-family: 'birds';
+    src: url(../fonts/Birds\ of\ Paradise\ ©\ PERSONAL\ USE\ ONLY.ttf);
+}
+
+
+#frase {
+    font-family: 'birds';
+}
